@@ -140,8 +140,8 @@ INDEX = f"""<div class="sky"><section class="wrap hero">
     <div class="card"><h3>Dates from a sentence</h3><p>"Full moon rising behind the lighthouse, near sunset." Predawn searches the year and lists every match, best light first, with how far to step left or right.</p></div>
     <div class="card"><h3>Will anything block it?</h3><p>Line of sight checks the ground between you and the horizon and tells you when the moon clears the rocks or the sun clears the ridge.</p></div>
     <div class="card"><h3>See it from anywhere</h3><p>Scout shows a 3D view from your spot with the light at the minute you chose. On site, the camera view shows where the sun and moon will rise.</p></div>
-    <div class="card"><h3>Gets you there on time</h3><p>Leave-now and wake alarms from your drive and walk, a countdown in the Dynamic Island, and a forecast re-check 48 and 3 hours before.</p></div>
-    <div class="card"><h3>Built for the dark</h3><p>Red night keeps your eyes adapted. Big targets for gloved hands. Saved plans keep working without signal.</p></div>
+    <div class="card"><h3>Gets you there on time</h3><p>A leave-now alert from the drive and walk time you add to a plan, an optional wake alarm, a countdown in the Dynamic Island, and forecast alerts 48 and 3 hours before.</p></div>
+    <div class="card"><h3>Built for the dark</h3><p>Red night keeps your eyes adapted. Big targets for gloved hands. Sun and moon times work without signal.</p></div>
   </div>
 </section>
 
@@ -160,10 +160,10 @@ INDEX = f"""<div class="sky"><section class="wrap hero">
 </section>
 
 <section class="wrap" id="pricing" aria-labelledby="price-h">
-  <div class="section-head"><h2 id="price-h">Free to start</h2><p>Tonight, planning, Find dates, the camera view and most tools are free. Pro is for the night shooters and the obsessive planners.</p></div>
+  <div class="section-head"><h2 id="price-h">Free to start</h2><p>Tonight, planning, Find dates, the camera view, forecast alerts and most tools are free. Pro is for the night shooters and the obsessive planners.</p></div>
   <div class="pricing">
-    <div class="card"><h3>Free</h3><div class="price">$0</div><ul><li>Tonight's verdict and every light band</li><li>Plan map with sun and moon lines, line of sight and clouds</li><li>Find dates and matches</li><li>Camera view and Scout</li><li>Most calculators</li></ul></div>
-    <div class="card hi"><h3>Pro, yearly</h3><div class="price">$19.99 <small>/ year</small></div><ul><li>1-week free trial for new subscribers</li><li>Milky Way, shadow and tide layers</li><li>Forecast alerts and cloud by height</li><li>More than one Field pack</li><li>NOAA tides, polar alignment, star trails, time-lapse</li><li>Apple Watch app</li></ul></div>
+    <div class="card"><h3>Free</h3><div class="price">$0</div><ul><li>Tonight's verdict and every light band</li><li>Plan map with sun and moon lines, line of sight and clouds</li><li>Find dates and matches</li><li>Camera view and Scout</li><li>Forecast and leave-now alerts</li><li>The tide on each plan</li><li>12 of the 14 calculators</li></ul></div>
+    <div class="card hi"><h3>Pro, yearly</h3><div class="price">$19.99 <small>/ year</small></div><ul><li>1-week free trial for new subscribers</li><li>Milky Way, shadow and tide layers</li><li>Cloud by height</li><li>NOAA tide charts, polar alignment, star trails, time-lapse</li><li>Apple Watch app</li></ul></div>
     <div class="card"><h3>Pro, once</h3><div class="price">$39.99</div><ul><li>Everything in Pro</li><li>One purchase, no subscription</li><li>Yours to keep</li></ul></div>
   </div>
   <p class="note" style="margin-top:16px">US prices; they may differ in your country. The yearly plan renews automatically unless cancelled at least 24 hours before it ends. Manage it in your Apple Account settings.</p>
@@ -307,12 +307,12 @@ FAQ = [
   ("Does the camera view work everywhere?", "It needs a device with a camera and works best after a short calibration: point at the sun or moon to lock the compass. Without a camera, use Scout's 3D view instead."),
  ]),
  ("Alerts and the field", [
-  ("Which alerts will I get?", "For each saved plan: a forecast re-check 48 and 3 hours before (it says if the outlook changed), a leave-now reminder based on drive and walk time, and an optional wake alarm. Change them in Settings > Alerts."),
+  ("Which alerts will I get?", "For each saved plan: a forecast alert 48 hours and 3 hours before (when iOS lets Predawn refresh in the background, it says whether the sky looks clear), a leave-now alert once you add a drive or walk time to the plan, and an optional wake alarm 30 minutes before that. They are ordinary notifications, so Silent mode and Focus can quiet them. Change them in Settings > Alerts."),
   ("How do I turn on Red night?", "From Settings, the Control Center control, or let it turn on by itself after dark."),
-  ("Will my plan work with no signal?", "Yes. Times, positions, line of sight and the timeline are saved with the plan. Maps you haven't viewed may not load offline."),
+  ("Will my plan work with no signal?", "Partly. Sun and moon times, positions and the timeline are worked out on your iPhone, so they always work. Terrain and tides you have already loaded stay on the phone. Maps, the forecast, place search and building heights need a connection."),
  ]),
  ("Predawn Pro", [
-  ("What does Pro add?", "Milky Way core, terrain shadow and tide layers on the map, forecast alerts and cloud by height, more than one Field pack, NOAA tide predictions for US coasts, polar alignment, star trails, time-lapse and the Apple Watch app."),
+  ("What does Pro add?", "Milky Way core, terrain shadow and tide layers on the map, cloud by height, NOAA tide charts for US coasts, polar alignment, star trails, time-lapse and the Apple Watch app. Forecast alerts and the tide on each plan are free."),
   ("How do I restore a purchase?", "Open the Pro screen from Settings and tap Restore Purchases. Use the same Apple Account you bought with."),
   ("How do I cancel the yearly plan?", "In Settings > [your name] > Subscriptions on your iPhone, at least 24 hours before it renews."),
  ]),
