@@ -7,6 +7,7 @@ APP_ID = "6834539845"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
 EMAIL = "info@jakeawilliams.com"
 UPDATED = "November 25, 2026"
+TERMS_UPDATED = "December 22, 2026"
 
 CSS = """:root{--bg:#0B0B12;--bg2:#15151F;--bg3:#1E1E2A;--label:#F5F5F7;--label2:#AEAEBA;--label3:#7C7C8A;--accent:#FFFFFF;--onaccent:#000000;--sep:rgba(255,255,255,.10);--golden:#FFB340;--blue:#7D7AFF;color-scheme:dark}
 @media (prefers-color-scheme:light){:root{--bg:#F7F7F9;--bg2:#FFFFFF;--bg3:#EFEFF4;--label:#0B0B12;--label2:#4A4A55;--label3:#6E6E78;--accent:#000000;--onaccent:#FFFFFF;--sep:rgba(0,0,0,.10);color-scheme:light}}
@@ -163,8 +164,8 @@ INDEX = f"""<div class="sky"><section class="wrap hero">
   <div class="section-head"><h2 id="price-h">Free to start</h2><p>Tonight, planning, Find dates, the camera view, forecast alerts and most tools are free. Pro is for the night shooters and the obsessive planners.</p></div>
   <div class="pricing">
     <div class="card"><h3>Free</h3><div class="price">$0</div><ul><li>Tonight's verdict and every light band</li><li>Plan map with sun and moon lines, line of sight and clouds</li><li>Find dates and matches</li><li>Camera view and Scout</li><li>Forecast and leave-now alerts</li><li>The tide on each plan</li><li>12 of the 14 calculators</li></ul></div>
-    <div class="card hi"><h3>Pro, yearly</h3><div class="price">$19.99 <small>/ year</small></div><ul><li>1-week free trial for new subscribers</li><li>Milky Way, shadow and tide layers</li><li>Cloud by height</li><li>NOAA tide charts, polar alignment, star trails, time-lapse</li><li>Apple Watch app</li></ul></div>
-    <div class="card"><h3>Pro, once</h3><div class="price">$39.99</div><ul><li>Everything in Pro</li><li>One purchase, no subscription</li><li>Yours to keep</li></ul></div>
+    <div class="card hi"><h3>Pro, yearly</h3><div class="price">$9.99 <small>/ year from December 24, 2026</small></div><ul><li>1-week free trial for new subscribers</li><li>Milky Way, shadow and tide layers</li><li>Cloud by height</li><li>NOAA tide charts, polar alignment, star trails, time-lapse</li><li>Apple Watch app</li></ul></div>
+    <div class="card"><h3>Pro, once</h3><div class="price">$14.99</div><ul><li>Everything in Pro</li><li>One purchase, no subscription</li><li>Yours to keep</li></ul></div>
   </div>
   <p class="note" style="margin-top:16px">US prices; they may differ in your country. The yearly plan renews automatically unless cancelled at least 24 hours before it ends. Manage it in your Apple Account settings.</p>
 </section>
@@ -245,7 +246,7 @@ PRIVACY = f"""<article class="legal">
 
 TERMS = f"""<article class="legal">
 <h1>Terms of Use</h1>
-<p class="updated">Last updated {UPDATED}</p>
+<p class="updated">Last updated {TERMS_UPDATED}</p>
 <h2>1. Agreement</h2>
 <p>These terms cover your use of the Predawn app for iPhone and iPad, provided by Jake Williams ("we", "us"). By downloading or using Predawn you agree to them. If you do not agree, do not use the app. Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standard end user license agreement</a> also applies.</p>
 <h2>2. What Predawn does</h2>
@@ -264,8 +265,8 @@ TERMS = f"""<article class="legal">
 <h2>5. Predawn Pro</h2>
 <p>Predawn is free to download and use. Predawn Pro unlocks extra features and is offered in two ways:</p>
 <ul>
-<li><strong>Yearly:</strong> $19.99 per year, renewing each year until cancelled, with a one-week free trial for eligible new subscribers.</li>
-<li><strong>Once:</strong> $39.99. It does not renew and unlocks Pro for as long as the app is offered.</li>
+<li><strong>Yearly:</strong> $9.99 per year from December 24, 2026 ($19.99 before that date), renewing each year until cancelled, with a one-week free trial for eligible new subscribers.</li>
+<li><strong>Once:</strong> $14.99. It does not renew and unlocks Pro for as long as the app is offered.</li>
 </ul>
 <p>Prices are for the United States and may differ elsewhere. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless you turn off auto-renew at least 24 hours before the end of the current period. Manage or cancel it in your App Store account settings. If you start a free trial and do not cancel before it ends, it becomes a paid subscription. Any unused part of a free trial is forfeited when you buy a subscription. Refunds are handled by Apple under its policies.</p>
 <h2>6. Acceptable use and safety</h2>
