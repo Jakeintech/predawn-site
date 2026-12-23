@@ -37,7 +37,7 @@ section{padding-top:56px;padding-bottom:56px}.section-head{max-width:620px;margi
 .card{background:var(--bg2);border-radius:26px;padding:22px;box-shadow:inset 0 0 0 1px var(--sep)}
 .card p{color:var(--label2);margin:0}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
-.shot figure{margin:0}.shot img{width:100%;border-radius:30px;box-shadow:0 0 0 1px var(--sep)}
+.shot figure{margin:0}.shot img{width:100%;height:auto;border-radius:30px;box-shadow:0 0 0 1px var(--sep)}
 .shot figcaption{margin-top:12px}.shot figcaption b{display:block}.shot figcaption span{color:var(--label2);font-size:15px}
 .tools{columns:2;gap:28px;padding:0;margin:0;list-style:none}.tools li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--sep)}
 .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -163,7 +163,7 @@ GUIDES = [
   "desc": "How far back to stand, which evening to go and what lens to use for a full moon behind a building, with a worked example and 2027 dates.",
   "h1": "How do I photograph the full moon behind a landmark?",
   "home": "Distance, direction, lens size and the 2027 full moon evenings.",
-  "answer": "To photograph the full moon behind a landmark, stand far back on the line where the moon's direction runs through it, on an evening when the moon rises close to sunset; Predawn: Sun &amp; Moon Planner, an app for iPhone and iPad, works out those dates and that spot for you.",
+  "answer": "To photograph the full moon behind a landmark, stand far back on the line where the moon's direction runs through it, on an evening when the moon rises close to sunset. Predawn: Sun &amp; Moon Planner, an app for iPhone and iPad, works out those dates and that spot for you.",
   "body": """<h2>How far back should I stand?</h2>
 <p>The moon is about half a degree wide from anywhere on Earth. The landmark isn't fixed like that: it looks smaller the farther you walk away. So distance, and not zoom, decides how big the moon looks beside it.</p>
 <p>Here's how a 100-foot lighthouse compares.</p>
@@ -207,7 +207,7 @@ GUIDES = [
   "desc": "Milky Way season for the US, 2027 new moon nights with hours of dark sky, and shutter speeds from the 500 and NPF rules, with their limits.",
   "h1": "When can I photograph the Milky Way, and with what settings?",
   "home": "The season, 2027 new moon nights, and the 500 and NPF rules.",
-  "answer": "From most of the US, photograph the bright core of the Milky Way between March and September, on a clear night near new moon, with a wide lens wide open, ISO 3200 and a shutter of about 10 to 20 seconds; Predawn: Sun &amp; Moon Planner, an app for iPhone and iPad, scores tonight's sky and works out the sharp shutter for your camera.",
+  "answer": "From most of the US, photograph the bright core of the Milky Way between March and September, on a clear night near new moon, with a wide lens wide open, ISO 3200 and a shutter of about 10 to 20 seconds. Predawn: Sun &amp; Moon Planner, an app for iPhone and iPad, scores tonight's sky and works out the sharp shutter for your camera.",
   "body": """<h2>Which nights are dark enough?</h2>
 <p>You need the core up, the sun at least 18° below the horizon, and the moon down or very thin. These are the 2027 new moon nights in the season for 40° north, the latitude of Denver and Philadelphia. The hours count the time the core is at least 10° up in full darkness.</p>
 """ + table(["New moon (Eastern)", "Core in a dark sky", "When to look"], [
@@ -256,7 +256,7 @@ GUIDES = [
   "desc": "Golden hour and blue hour in minutes before and after sunset, by latitude and season, with the sun angles behind them and where the sun sets.",
   "h1": "When is golden hour, and how long does it last?",
   "home": "Minutes before and after sunset, by latitude and season.",
-  "answer": "In most of the US, golden hour starts 30 to 50 minutes before sunset and ends 15 to 25 minutes after it, so it lasts about 45 to 70 minutes; Predawn: Sun &amp; Moon Planner, an app for iPhone and iPad, gives it to the minute for your place and date.",
+  "answer": "In most of the US, golden hour starts 30 to 50 minutes before sunset and ends 15 to 25 minutes after it, so it lasts about 45 to 70 minutes. Predawn: Sun &amp; Moon Planner, an app for iPhone and iPad, gives it to the minute for your place and date.",
   "body": """<h2>How do I work it out from the sunset time?</h2>
 <p>Look up tonight's sunset, find the latitude closest to yours, and add or subtract. These are minutes from sunset over a level horizon.</p>
 """ + table(["Latitude", "Season", "Golden hour starts", "Golden hour ends", "Blue hour ends"], [
@@ -341,7 +341,7 @@ guides_html = "\n".join(f'    <li><a href="{g["file"]}">{g["h1"]}</a><span>{g["h
 
 INDEX = f"""<div class="sky"><section class="wrap hero">
   <div>
-    <span class="eyebrow">Sun &amp; moon photo planner for iPhone</span>
+    <span class="eyebrow">Sun &amp; moon photo planner for iPhone and iPad</span>
     <h1>Know the minute.</h1>
     <p class="lede">Pick a landmark, choose the sun or the moon, and Predawn finds the dates it lines up, where to stand and what to dial in. Then it checks the sky and gets you there on time.</p>
     <div class="cta"><a class="btn" href="{STORE}">Download on the App Store</a><span class="note">Free to start. No account.</span></div>
@@ -350,7 +350,7 @@ INDEX = f"""<div class="sky"><section class="wrap hero">
 </section></div>
 
 <section class="wrap" aria-labelledby="how">
-  <div class="section-head"><h2 id="how">Plan the picture, not the paperwork</h2><p>Most planners give you a map full of lines and leave the maths to you. Predawn starts with the answer.</p></div>
+  <div class="section-head"><h2 id="how">Plan the picture, not the paperwork</h2><p>Predawn starts with the answer: the date, the spot and the minute. The map and the math are there when you want them.</p></div>
   <div class="features">
     <div class="card"><h3>An answer for tonight</h3><p>Go, Check or No for the night sky, with the reason: the moon, how long it's truly dark, and the cloud forecast hour by hour.</p></div>
     <div class="card"><h3>Dates from a sentence</h3><p>"Full moon rising behind the lighthouse, near sunset." Predawn searches the year and lists every match, best light first, with how far to step left or right.</p></div>
@@ -405,7 +405,7 @@ INDEX = f"""<div class="sky"><section class="wrap hero">
 
 <section class="wrap" style="text-align:center">
   <h2>Know the minute.</h2>
-  <p class="note">Predawn for iPhone. Requires iOS 26 or later.</p>
+  <p class="note">Predawn for iPhone and iPad. Requires iOS 26 or iPadOS 26, or later.</p>
   <a class="btn" href="{STORE}">Download on the App Store</a>
 </section>
 """
